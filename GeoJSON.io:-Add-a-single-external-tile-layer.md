@@ -16,3 +16,7 @@ GeoJSON.io has an API that allows you to access Leaflet methods for creating a m
  -  `window.api.map.addLayer(lex1855)`
 8. The 1855 map should show up in your GeoJSON.io map. If you want to remove that layer, do the following:
  - `window.api.map.removeLayer(lex1855)`
+
+## Useful links
+- [GeoJSON.io API Reference](https://github.com/mapbox/geojson.io/blob/gh-pages/API.md)
+- [Leaflet Reference](http://leafletjs.com/reference.html) 
