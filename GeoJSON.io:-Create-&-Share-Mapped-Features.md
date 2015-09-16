@@ -28,3 +28,11 @@ GeoJSON.io makes it pretty simple to add attributes. In the right hand pane of t
 You'll see a blank table pop up with the same number of rows as features on your map. Click a row. The map zooms to that feature! Add the year of the map off of which you digitized that feature. If you want to leave any extra details about that features, create a new column called `note` and put that information there. Repeat for all your features.
 
 ![](http://i1025.photobucket.com/albums/y314/maptimelex/maptimewet/000_attribute_zpsdyublofk.gif)
+
+## Share your features!
+
+Once you're finished mapping some features, be sure to share your data with the rest of the gang. We'll compile everyone's digitizations and make a master file of the mapped water. GeoJSON.io will save your features as a Gist. We just need you to email the URL of that Gist to maptimelex@gmail.com. How do you get that URL? Glad you asked! Here's a helpful diagram:
+
+![](http://i1025.photobucket.com/albums/y314/maptimelex/maptimewet/000_share_zpsa1jskqhs.jpg)
+
+ 
