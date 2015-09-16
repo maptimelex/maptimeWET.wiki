@@ -9,4 +9,8 @@
 - Map the missing water!
 - Make a map!
 
+## For 9/16 Meetup
+
+![](http://i1025.photobucket.com/albums/y314/maptimelex/000_maptimewetwork_zpso5mjxaw8.png)
+
 ## "Final" draft due: October 1
