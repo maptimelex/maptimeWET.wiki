@@ -21,4 +21,10 @@ There are slight differences in how you add each geometry type:
 
 ![](http://i1025.photobucket.com/albums/y314/maptimelex/maptimewet/000_features_zpso8dmyu37.gif)
 
+## Add attributes
 
+GeoJSON.io makes it pretty simple to add attributes. In the right hand pane of the interface, switch over to the *Table* tab, click *new column*, and name it `year`.
+
+You'll see a blank table pop up with the same number of rows as features on your map. Click a row. The map zooms to that feature! Add the year of the map off of which you digitized that feature. If you want to leave any extra details about that features, create a new column called `note` and put that information there. Repeat for all your features.
+
+![](http://i1025.photobucket.com/albums/y314/maptimelex/maptimewet/000_attribute_zpsdyublofk.gif)
